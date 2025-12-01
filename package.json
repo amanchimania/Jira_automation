@@ -1,0 +1,24 @@
+{
+  "name": "jira-subtask-creator",
+  "version": "1.0.0",
+  "description": "CLI tool to create Jira subtasks from a parent issue",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "start": "node index.js",
+    "create": "node index.js"
+  },
+  "keywords": [
+    "jira",
+    "subtask",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "inquirer": "^8.2.5"
+  }
+}
+

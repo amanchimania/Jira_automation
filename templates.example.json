@@ -1,0 +1,71 @@
+{
+  "customTemplates": {
+    "QA Testing": [
+      {
+        "summary": "Create Test Plan",
+        "description": "Document comprehensive test plan and test cases"
+      },
+      {
+        "summary": "Setup Test Environment",
+        "description": "Prepare testing environment and test data"
+      },
+      {
+        "summary": "Execute Test Cases",
+        "description": "Run all planned test cases"
+      },
+      {
+        "summary": "Log Defects",
+        "description": "Document and log any defects found"
+      },
+      {
+        "summary": "Regression Testing",
+        "description": "Perform regression testing"
+      }
+    ],
+    "Content Writing": [
+      {
+        "summary": "Research and Outline",
+        "description": "Research topic and create content outline"
+      },
+      {
+        "summary": "First Draft",
+        "description": "Write first draft of content"
+      },
+      {
+        "summary": "Review and Edit",
+        "description": "Review and edit content"
+      },
+      {
+        "summary": "Final Review",
+        "description": "Final review and approval"
+      },
+      {
+        "summary": "Publish",
+        "description": "Publish content to platform"
+      }
+    ],
+    "DevOps Deployment": [
+      {
+        "summary": "Prepare Release Notes",
+        "description": "Document changes and create release notes"
+      },
+      {
+        "summary": "Deploy to Staging",
+        "description": "Deploy to staging environment"
+      },
+      {
+        "summary": "Staging Verification",
+        "description": "Verify deployment in staging"
+      },
+      {
+        "summary": "Deploy to Production",
+        "description": "Deploy to production environment"
+      },
+      {
+        "summary": "Post-Deployment Monitoring",
+        "description": "Monitor application after deployment"
+      }
+    ]
+  }
+}
+
